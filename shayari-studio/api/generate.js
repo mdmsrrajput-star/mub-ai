@@ -4,11 +4,12 @@ export default async function handler(req, res) {
   const key = process.env.FAL_KEY;
   if (!key) return res.status(503).json({ error: "Music generation is not configured yet. Add FAL_KEY in Vercel Project Settings → Environment Variables, then redeploy." });
   try {
-    const { poetry, genre="Jazz", voice="Deep male", language="Auto-detect", mood="Melancholic", tempo="Slow" } = req.body || {};
-    if (typeof poetry !== "string" || !poetry.trim()) return res.status(400).json({ error: "Please provide your shayari." });
-    if (poetry.length > 3500) return res.status(400).json({ error: "Poetry must be 3,500 characters or fewer." });
+    const { poetry, genre="Jazz", style="", voice="Deep male", language="Auto-detect", mood="Melancholic", tempo="Slow" } = req.body || {};
+    if (typeof poetry !== "string" || !poetry.trim()) return res.status(400).json({ error: "Please provide your lyrics." });
+    if (poetry.length > 3500) return res.status(400).json({ error: "Lyrics must be 3,500 characters or fewer." });
     const instrumental = voice === "Instrumental only";
-    const prompt = `Original ${genre} song, ${mood} mood, ${voice} vocal, ${language} language, ${tempo} tempo. Create a complete, polished song with a memorable original melody and genre-appropriate instruments. Clear expressive diction; preserve the supplied lyrics exactly without adding, translating, or paraphrasing words. Use tasteful instrumental introduction, musical interludes and outro. Do not imitate any named artist or existing recording.`;
+    const cleanStyle = typeof style === "string" ? style.trim().slice(0, 1800) : "";
+    const prompt = `Original ${genre} song. ${cleanStyle ? `Detailed style direction: ${cleanStyle}. ` : ""}${mood} mood, ${voice} vocal, ${language} language, ${tempo} tempo. Create a complete, polished song with a memorable original melody and genre-appropriate instruments. Clear expressive diction; preserve the supplied lyrics exactly without adding, translating, or paraphrasing words. Use tasteful instrumental introduction, musical interludes and outro. Do not imitate any named artist or existing recording.`;
     const payload = {
       prompt,
       lyrics: instrumental ? "" : poetry.trim(),
