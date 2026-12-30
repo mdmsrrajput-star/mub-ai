@@ -1,16 +1,28 @@
 # MuB Shayari Studio
 
-Mobile-first poetry-to-music prompt studio.
+Mobile-first poetry-to-music studio.
 
-## Current MVP
-- Paste Urdu, Hindi, Punjabi or English poetry
-- Choose Jazz, Classical, Hip-hop, Sufi/Qawwali, Acoustic or Cinematic
-- Configure vocal, language, mood and tempo
-- Build, copy and download a structured music-generation brief
+## Features
+- Urdu/Hindi/Punjabi/English poetry input
+- Jazz, Classical, Hip-hop, Sufi/Qawwali, Acoustic and Cinematic genres
+- Vocal, language, mood and tempo controls
+- Prompt builder, copy and TXT export
+- Actual song generation via fal.ai MiniMax Music 2.6
+- MP3 playback and provider-hosted download link
 
-## Audio generation
-The first MVP intentionally does not claim to generate audio. Connect a licensed music-generation provider through a server-side API route before enabling audio generation. Keep provider credentials in Vercel environment variables; never expose API keys in browser code.
+## Setup
+1. Deploy this folder as the Vercel project root.
+2. In Vercel → Project Settings → Environment Variables, add `FAL_KEY` with an API key from https://fal.ai/dashboard/keys.
+3. Enable it for Production (and Preview if needed), then redeploy.
+4. Test with a short original lyric first.
 
-## Deploy
-Vercel project root directory: `shayari-studio`.
-No build step is required for this static MVP.
+The API key is read only by server-side functions and is never sent to the browser.
+
+## Provider and cost
+The fal.ai model page currently lists MiniMax Music 2.6 at $0.15 per audio. Actual billing, taxes, FX and account availability are determined by fal.ai. Set a low account spend limit and monitor usage.
+
+## Notes
+- This MVP sends user-provided lyrics unchanged to the provider (except trimming leading/trailing whitespace).
+- The API route does not generate extra lyrics.
+- The returned audio URL is hosted by the provider. Add permanent storage (e.g. object storage) before promising long-term song history.
+- Check provider terms and rights for your intended distribution before commercial launch.
