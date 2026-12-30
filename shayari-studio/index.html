@@ -2,89 +2,86 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b12"><title>MuB Shayari Studio — Words into Music</title>
+<meta name="theme-color" content="#111114"><title>MuB Music Studio</title>
 <style>
-:root{color-scheme:dark;--bg:#090b12;--panel:#121722;--panel2:#171f2d;--line:#273244;--muted:#9aa7b8;--text:#f5f6fa;--gold:#e7bd70;--mint:#9de2d0}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#263149 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:1120px;margin:auto;padding:24px 18px 64px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#f2d18c,#9b6b38);display:grid;place-items:center;color:#111;font-size:21px}.tag{font-size:12px;color:var(--mint);border:1px solid #31564f;padding:6px 10px;border-radius:99px}
-.hero{padding:34px 0 26px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(34px,7vw,62px);line-height:1.03;letter-spacing:-2px;margin:10px 0 12px;max-width:720px}.hero p{color:var(--muted);max-width:620px;margin:0}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}.panel{background:linear-gradient(160deg,#151d2a,#10151e);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 55px #0003}.panel h2{font-size:17px;margin:0 0 16px}.label{display:block;font-size:12px;color:#bdc8d6;font-weight:700;margin:16px 0 8px}textarea,select,input{width:100%;background:#0b111a;border:1px solid #303d50;color:var(--text);border-radius:12px;padding:13px 14px;font:inherit;outline:none}textarea{min-height:150px;resize:vertical;line-height:1.7}textarea:focus,select:focus{border-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.choice{border:1px solid #303b4d;background:#101722;border-radius:13px;padding:12px 8px;text-align:center;cursor:pointer;color:#d8dfeb;transition:.15s}.choice:hover{border-color:#8b744f}.choice.active{border-color:var(--gold);background:#2b251c;color:#ffe2a9;box-shadow:inset 0 0 0 1px #9c7744}.choice span{display:block;font-size:20px;margin-bottom:3px}.choice small{font-size:11px;color:var(--muted)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.primary{border:0;border-radius:13px;background:linear-gradient(135deg,#f0d18e,#c58e4d);color:#17130d;font-weight:850;padding:14px 18px;width:100%;font-size:15px;cursor:pointer;margin-top:18px}.primary:disabled{opacity:.55;cursor:wait}.audio-box{margin-top:16px;padding:14px;border:1px solid #365447;background:#111b1a;border-radius:14px}.audio-box audio{width:100%;margin-top:10px}.audio-box a{color:var(--gold);font-weight:700}.secondary{border:1px solid #3a475a;background:#172131;color:#edf2f8;border-radius:11px;padding:10px 13px;font-weight:700;cursor:pointer}.preview{background:#0b111a;border:1px solid #283447;border-radius:15px;padding:16px;white-space:pre-wrap;min-height:210px;color:#d9e2ef;font-size:13px;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.note{color:var(--muted);font-size:12px;margin-top:12px}.status{padding:13px;border-radius:13px;background:#1b241f;border:1px solid #365447;color:#b9e8d8;font-size:13px;margin-top:14px}.footer{color:#778496;font-size:12px;text-align:center;margin-top:28px}.hidden{display:none}
-@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{padding:16px 13px 44px}.panel{padding:17px}.hero{padding-top:20px}.top{margin-bottom:16px}.grid{grid-template-columns:repeat(2,1fr)}}
+:root{color-scheme:dark;--bg:#111113;--panel:#19191d;--panel2:#222226;--line:#303036;--muted:#9999a3;--text:#f4f2f5;--purple:#c9b6ff;--pink:#f18ab5;--gold:#e8c47a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,textarea,input,select{font:inherit}button{cursor:pointer}
+.app{min-height:100vh;display:grid;grid-template-columns:184px minmax(390px,1fr) 290px;grid-template-rows:1fr 66px;max-width:1600px;margin:auto}.sidebar{grid-row:1/2;background:#151518;border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;gap:8px}.brand{font-size:20px;font-weight:850;letter-spacing:.5px;padding:0 10px 25px}.brand span{color:var(--purple)}.nav{display:flex;align-items:center;gap:12px;padding:11px 12px;border:0;border-radius:12px;background:transparent;color:#b8b6bf;text-align:left}.nav.active,.nav:hover{background:#2b2930;color:#fff}.nav .ico{width:20px;text-align:center;font-size:17px}.sidebar .bottom{margin-top:auto}.profile{padding:12px 10px;color:#aaa;font-size:12px}
+.main{padding:20px 22px 100px;min-width:0;max-width:780px;width:100%;margin:0 auto}.topline{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.topline h1{font-size:17px;margin:0}.model{border:1px solid var(--line);border-radius:20px;padding:7px 11px;color:#c8c4ce;font-size:11px}.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:18px}.tab{padding:10px 3px;color:#aaa;border:0;background:none;border-bottom:2px solid transparent}.tab.active{color:white;border-color:var(--purple)}
+.editor{background:#1c1c20;border:1px solid #29292f;border-radius:18px;padding:15px;margin-bottom:14px}.section-head{display:flex;align-items:center;justify-content:space-between;color:#e6e2eb;font-weight:700;margin-bottom:12px}.hint{font-size:11px;color:var(--muted);font-weight:400}textarea{width:100%;min-height:190px;resize:vertical;border:0;outline:0;background:transparent;color:#f6f1f6;line-height:1.75;padding:4px 0}textarea::placeholder{color:#77747e}.style-input{min-height:86px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.chip{background:#29282e;border:1px solid #38363f;color:#d2cdd8;border-radius:20px;padding:7px 11px;font-size:11px}.chip.active{background:#392d4c;border-color:#a98bdf;color:#eadcff}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field label{display:block;color:#aaa5b0;font-size:11px;margin:0 0 6px}.field select,.field input{width:100%;background:#242329;color:white;border:1px solid #3a3841;border-radius:10px;padding:10px}.create{width:100%;border:0;border-radius:13px;padding:14px;background:var(--purple);color:#21182d;font-weight:850;margin-top:15px}.create:disabled{opacity:.55}.status{font-size:12px;color:#c8b7e7;background:#282331;border:1px solid #443751;padding:11px;border-radius:11px;margin-top:10px}.player-result{margin-top:12px;background:#202027;border:1px solid #3b3544;border-radius:13px;padding:12px}.player-result audio{width:100%;margin-top:8px}.player-result a{color:var(--purple)}
+.right{background:#151518;border-left:1px solid var(--line);padding:20px 14px 90px;min-width:0}.right-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.right-head h2{font-size:15px;margin:0}.right-head button{background:transparent;border:1px solid var(--line);color:#ddd;border-radius:9px;padding:6px 9px}.song-list{display:flex;flex-direction:column;gap:11px}.song{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;padding:7px;border-radius:12px;background:transparent;border:1px solid transparent}.song:hover{background:#202025;border-color:#34333a}.cover{width:58px;height:58px;border-radius:9px;background:linear-gradient(140deg,#51466b,#1d2636 60%,#a66c70);display:grid;place-items:center;font-size:22px}.song strong{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.song small{font-size:10px;color:#999;display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.song button{background:none;border:0;color:#aaa;padding:3px 5px 0 0;font-size:11px}.empty{color:#8e8a95;text-align:center;padding:40px 12px;font-size:12px}
+.bottom-player{grid-column:1/-1;grid-row:2;background:#202024;border-top:1px solid #39383e;display:flex;align-items:center;gap:14px;padding:8px 18px;position:sticky;bottom:0;z-index:5}.track-art{width:42px;height:42px;border-radius:7px;background:linear-gradient(135deg,#54426a,#292a34);display:grid;place-items:center}.track-meta{min-width:120px;max-width:220px}.track-meta strong{display:block;font-size:12px}.track-meta small{color:#999;font-size:10px}.controls{display:flex;align-items:center;gap:14px;margin:auto}.controls button{border:0;background:none;color:#eee;font-size:17px}.timeline{display:flex;align-items:center;gap:9px;flex:1;max-width:400px;color:#aaa;font-size:10px}.timeline input{width:100%;accent-color:var(--purple)}.volume{width:90px;accent-color:var(--purple)}
+.mobile-nav{display:none}
+@media(max-width:900px){.app{grid-template-columns:68px minmax(330px,1fr) 240px}.sidebar{padding:18px 8px}.brand{font-size:0;text-align:center;padding:0 0 20px}.brand:after{content:'♫';font-size:22px;color:var(--purple)}.nav{justify-content:center;padding:12px 5px}.nav .txt{display:none}.profile{display:none}.right{padding:18px 9px}.song{grid-template-columns:48px 1fr;gap:7px;padding:5px}.cover{width:48px;height:48px}}
+@media(max-width:650px){.app{display:flex;flex-direction:column;min-height:100vh}.sidebar{display:none}.main{padding:15px 13px 95px;max-width:none}.right{border-left:0;border-top:1px solid var(--line);padding:17px 13px 100px}.song-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.song{grid-template-columns:48px minmax(0,1fr)}.bottom-player{position:fixed;left:0;right:0;bottom:0;padding:7px 10px;gap:8px}.track-meta{min-width:78px;max-width:105px}.timeline{max-width:none;gap:4px}.volume{display:none}.controls{gap:7px;margin:0}.controls button{font-size:15px}.fields{gap:8px}.editor{padding:13px}.mobile-nav{display:flex;position:sticky;top:0;z-index:4;background:#17171b;border-bottom:1px solid var(--line);padding:7px;gap:6px}.mobile-nav button{flex:1;background:transparent;border:0;color:#aaa;padding:8px 3px;border-radius:9px;font-size:11px}.mobile-nav button.active{background:#302b39;color:#fff}}
 </style></head>
-<body><main class="wrap">
-<header class="top"><div class="brand"><div class="logo">♫</div><div>MuB <span style="color:var(--gold)">Shayari Studio</span></div></div><div class="tag">AI MUSIC WORKSPACE</div></header>
-<section class="hero"><div class="eyebrow">Your words. Your sound.</div><h1>Turn shayari into<br><span style="color:var(--gold)">a song that feels.</span></h1><p>Shape poetry into jazz, classical, hip-hop, Sufi and cinematic song concepts. Build a detailed generation brief and keep every version together.</p></section>
-<section class="layout">
-<div class="panel"><h2>01 — Create your song</h2>
-<label class="label" for="poetry">YOUR SHAYARI</label><textarea id="poetry" placeholder="Paste your Urdu, Hindi, Punjabi or English poetry here...">चाहे तुम मेरी बीनाई खुरच डालो
-मैं फिर भी अपने ख़्वाब नहीं छोड़ूँगा।</textarea>
-<label class="label">CHOOSE A GENRE</label><div class="grid" id="genres">
-<button class="choice active" data-value="Jazz"><span>🎷</span>Jazz<small>Late-night, soulful</small></button>
-<button class="choice" data-value="Classical"><span>🎻</span>Classical<small>Elegant, timeless</small></button>
-<button class="choice" data-value="Hip-hop"><span>🎤</span>Hip-hop<small>Rhythmic, bold</small></button>
-<button class="choice" data-value="Sufi / Qawwali"><span>🪘</span>Sufi / Qawwali<small>Spiritual, intense</small></button>
-<button class="choice" data-value="Acoustic"><span>🎸</span>Acoustic<small>Warm, intimate</small></button>
-<button class="choice" data-value="Cinematic"><span>🎬</span>Cinematic<small>Epic, dramatic</small></button>
+<body>
+<div class="app">
+<aside class="sidebar">
+<div class="brand">MuB <span>Music</span></div>
+<button class="nav"><span class="ico">⌂</span><span class="txt">Home</span></button>
+<button class="nav"><span class="ico">⌕</span><span class="txt">Explore</span></button>
+<button class="nav active"><span class="ico">♫</span><span class="txt">Create</span></button>
+<button class="nav"><span class="ico">▤</span><span class="txt">Library</span></button>
+<div class="bottom"><div class="profile">● &nbsp; MuB Studio</div><button class="nav"><span class="ico">⚙</span><span class="txt">Settings</span></button></div>
+</aside>
+<nav class="mobile-nav"><button class="active" data-jump="createPanel">♫ Create</button><button data-jump="songsPanel">▤ Songs</button></nav>
+<main class="main" id="createPanel">
+<div class="topline"><h1>Create a song</h1><span class="model">MuB Music Studio</span></div>
+<div class="tabs"><button class="tab active">Songs</button><button class="tab" type="button" title="Coming soon">Speech</button><button class="tab" type="button" title="Coming soon">Visuals</button></div>
+<div class="editor">
+<div class="section-head"><span>Lyrics</span><span class="hint">Your words, your song</span></div>
+<textarea id="poetry" placeholder="[Verse 1]&#10;Write your lyrics here...&#10;&#10;[Chorus]&#10;Add your hook here...">[Verse 1]
+चाहे तुम मेरी बीनाई खुरच डालो
+मैं फिर भी अपने ख़्वाब नहीं छोड़ूँगा।
+
+[Chorus]
+टूटे हुए दिल की आवाज़ सुनो
+मैं दर्द को भी गीत बना दूँगा।</textarea>
 </div>
-<div class="row"><div><label class="label" for="voice">VOCAL</label><select id="voice"><option>Deep male</option><option>Soft male</option><option>Female</option><option>Duet</option><option>Instrumental only</option></select></div><div><label class="label" for="language">LANGUAGE</label><select id="language"><option>Auto-detect</option><option>Urdu</option><option>Hindi</option><option>Punjabi</option><option>English</option><option>Mixed</option></select></div></div>
-<div class="row"><div><label class="label" for="mood">MOOD</label><select id="mood"><option>Melancholic</option><option>Romantic</option><option>Hopeful</option><option>Rebellious</option><option>Spiritual</option><option>Energetic</option></select></div><div><label class="label" for="tempo">TEMPO</label><select id="tempo"><option>Slow</option><option selected>76 BPM — relaxed</option><option>Medium</option><option>Fast</option></select></div></div>
-<button class="primary" id="build">✦ Build my music prompt</button>
-<button class="primary" id="generate" style="background:linear-gradient(135deg,#a8e7d5,#5cae9a);margin-top:10px">♫ Generate actual song</button>
-<div class="note">Audio provider: fal.ai · MiniMax Music 2.6 · Indicative price: $0.15 per generated audio. Your FAL_KEY is kept server-side.</div>
-<div class="audio-box" id="audioBox" hidden><strong id="audioTitle">Your song is ready</strong><audio id="player" controls></audio><p><a id="audioDownload" target="_blank" rel="noopener">Download MP3</a></p></div>
-<div class="status" id="generationStatus" role="status">Audio generation will be available after adding FAL_KEY in Vercel.</div>
+<div class="editor">
+<div class="section-head"><span>Styles</span><span class="hint">Describe the sound</span></div>
+<textarea class="style-input" id="style" placeholder="e.g. aggressive dark jazz, gritty male vocals, saxophone...">Aggressive dark jazz, intense broken-heart heartbreak anthem, deep gritty male baritone vocals, explosive jazz piano, growling saxophone solos, heavy swinging drums, upright bass, dramatic brass, blues-rock jazz fusion, minor-key melodies, late-night noir atmosphere.</textarea>
+<div class="chips"><button class="chip active" data-style="Aggressive dark jazz">Dark jazz</button><button class="chip" data-style="Smooth romantic jazz">Smooth jazz</button><button class="chip" data-style="Sufi jazz fusion">Sufi jazz</button><button class="chip" data-style="Cinematic heartbreak">Cinematic</button></div>
 </div>
-<aside class="panel"><h2>02 — Generation brief</h2><div class="preview" id="output">Your song prompt will appear here. Choose your sound and tap “Build my music prompt”.</div><div class="actions"><button class="secondary" id="copy">Copy prompt</button><button class="secondary" id="download">Download .txt</button></div>
-<div class="status"><strong>Studio status</strong><br>Prompt builder ready · Music generation powered by MiniMax Music 2.6 via fal.ai.</div>
-<label class="label">YOUR WORKFLOW</label><div class="note">1. Paste poetry<br>2. Select genre and voice<br>3. Build your generation brief<br>4. Generate your song and download the MP3</div>
-</aside></section><div class="footer">MuB Shayari Studio · Original compositions · Respect the rights of poets and music creators</div></main>
+<div class="editor">
+<div class="section-head"><span>More options</span><span class="hint">Vocal and song settings</span></div>
+<div class="fields">
+<div class="field"><label for="voice">VOICE</label><select id="voice"><option>Deep male</option><option>Gritty male</option><option>Soft male</option><option>Female</option><option>Duet</option><option>Instrumental only</option></select></div>
+<div class="field"><label for="language">LANGUAGE</label><select id="language"><option>Auto-detect</option><option>Urdu</option><option>Hindi</option><option>Punjabi</option><option>English</option><option>Mixed</option></select></div>
+<div class="field"><label for="mood">MOOD</label><select id="mood"><option>Heartbroken and angry</option><option>Romantic</option><option>Melancholic</option><option>Hopeful</option><option>Rebellious</option><option>Spiritual</option></select></div>
+<div class="field"><label for="tempo">TEMPO</label><select id="tempo"><option>Slow</option><option selected>Medium — 110 BPM</option><option>Fast</option></select></div>
+</div>
+<div class="field" style="margin-top:12px"><label for="songTitle">SONG TITLE (OPTIONAL)</label><input id="songTitle" placeholder="Name your song"></div>
+<button class="create" id="generate">♫ &nbsp; Create</button>
+<div class="status" id="generationStatus" role="status">Ready when you are. Your music generation provider is configured separately.</div>
+<div class="player-result" id="audioBox" hidden><strong id="audioTitle">Your song is ready</strong><audio id="player" controls></audio><p><a id="audioDownload" target="_blank" rel="noopener">Download audio</a></p></div>
+</div>
+</main>
+<aside class="right" id="songsPanel">
+<div class="right-head"><h2>Songs</h2><button id="clearSongs">Clear list</button></div>
+<div class="song-list" id="songList"><div class="empty" id="emptySongs">Your generated songs will appear here.</div></div>
+</aside>
+<footer class="bottom-player">
+<div class="track-art">♫</div><div class="track-meta"><strong id="nowTitle">MuB Music</strong><small id="nowSub">Your studio player</small></div>
+<div class="controls"><button id="back" title="Restart">↶</button><button id="playPause" title="Play or pause">▶</button><button id="forward" title="Next">↪</button></div>
+<div class="timeline"><span id="currentTime">0:00</span><input id="seek" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div><input class="volume" id="volume" type="range" min="0" max="1" step=".05" value=".8" aria-label="Volume">
+</footer>
+</div>
 <script>
-let genre='Jazz',lastPrompt='',lastJob='';
-document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.choice').forEach(x=>x.classList.remove('active'));b.classList.add('active');genre=b.dataset.value}));
-function makePrompt(){const poetry=document.getElementById('poetry').value.trim();if(!poetry){alert('Please paste your shayari first.');return ''}const voice=document.getElementById('voice').value,language=document.getElementById('language').value,mood=document.getElementById('mood').value,tempo=document.getElementById('tempo').value;return `MU B SHAYARI STUDIO — MUSIC GENERATION BRIEF
-
-ORIGINAL POETRY (preserve exactly):
-${poetry}
-
-GENRE: ${genre}
-VOCALS: ${voice}
-LANGUAGE: ${language}
-MOOD: ${mood}
-TEMPO: ${tempo}
-
-COMPOSITION:
-Create an original, professionally arranged song built around the supplied poetry. Preserve every supplied line exactly; do not attribute newly written lyrics to the original poet. Use natural phrasing, expressive dynamics, clear diction and a memorable original melody.
-
-ARRANGEMENT:
-Open with a genre-appropriate instrumental motif, introduce the vocal with space around each line, add an instrumental response between vocal sections, build to an emotional but controlled climax, and finish with a distinctive instrumental outro.
-
-PRODUCTION:
-High-quality studio recording, balanced vocals and instruments, tasteful reverb, clean mix and master. Do not imitate a specific living singer or reproduce an existing recording.
-
-OUTPUT:
-Full song with vocals, plus an instrumental version if supported by the selected provider. Save title, genre, settings and provider job ID with the generation record.`}
-document.getElementById('build').onclick=()=>{lastPrompt=makePrompt();if(lastPrompt)document.getElementById('output').textContent=lastPrompt};
-document.getElementById('copy').onclick=async()=>{if(!lastPrompt)lastPrompt=makePrompt();if(!lastPrompt)return;try{await navigator.clipboard.writeText(lastPrompt);alert('Prompt copied.')}catch(e){alert('Copy is not available in this browser.')}};
-document.getElementById('generate').onclick=async()=>{
- const btn=document.getElementById('generate'),status=document.getElementById('generationStatus'),poetry=document.getElementById('poetry').value.trim();
- if(!poetry){alert('Please paste your shayari first.');return}
- btn.disabled=true;document.getElementById('audioBox').hidden=true;status.textContent='Sending your shayari to the music engine…';
- try{
-  const payload={poetry,genre,voice:document.getElementById('voice').value,language:document.getElementById('language').value,mood:document.getElementById('mood').value,tempo:document.getElementById('tempo').value};
-  const start=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
-  const data=await start.json();if(!start.ok)throw new Error(data.error||'Could not start generation');
-  lastJob=data.request_id;status.textContent='Song is being composed. Please keep this page open…';
-  let done=false;
-  for(let i=0;i<120;i++){
-   await new Promise(r=>setTimeout(r,3000));
-   const check=await fetch('/api/status?request_id='+encodeURIComponent(lastJob));const result=await check.json();
-   if(!check.ok)throw new Error(result.error||'Could not check generation status');
-   if(result.status==='COMPLETED'&&result.audio_url){document.getElementById('player').src=result.audio_url;document.getElementById('audioDownload').href=result.audio_url;document.getElementById('audioBox').hidden=false;document.getElementById('audioTitle').textContent='Your '+genre+' song is ready';status.textContent='Generation complete. Play or download your MP3 below.';done=true;break}
-   if(result.status==='FAILED')throw new Error(result.error||'The music provider failed this generation');
-   status.textContent=result.status==='IN_QUEUE'?'Waiting in the music queue…':'Composing your song…';
-  }
-  if(!done)throw new Error('Generation is taking longer than expected. Your request ID is '+lastJob+'. Try checking again later.');
- }catch(e){status.textContent='Generation error: '+e.message}
- finally{btn.disabled=false}
-};
-document.getElementById('download').onclick=()=>{if(!lastPrompt)lastPrompt=makePrompt();if(!lastPrompt)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lastPrompt],{type:'text/plain;charset=utf-8'}));a.download='mub-shayari-studio-prompt.txt';a.click();URL.revokeObjectURL(a.href)};
+const $=id=>document.getElementById(id);let currentAudio='',songs=[];
+function saveSongs(){try{localStorage.setItem('mubMusicSongs',JSON.stringify(songs))}catch(e){}}
+function loadSongs(){try{songs=JSON.parse(localStorage.getItem('mubMusicSongs')||'[]')}catch(e){songs=[]}renderSongs()}
+function renderSongs(){const list=$('songList');list.innerHTML='';if(!songs.length){list.innerHTML='<div class="empty">Your generated songs will appear here.</div>';return}songs.forEach((s,i)=>{const item=document.createElement('div');item.className='song';item.innerHTML='<div class="cover">♫</div><div><strong></strong><small></small><button type="button">▶ Play</button></div>';item.querySelector('strong').textContent=s.title;item.querySelector('small').textContent=s.style;item.querySelector('button').onclick=()=>setAudio(s.url,s.title,s.style);list.appendChild(item)})}
+function setAudio(url,title,sub){currentAudio=url;$('player').src=url;$('nowTitle').textContent=title;$('nowSub').textContent=sub;$('audioTitle').textContent=title;$('audioDownload').href=url;$('audioBox').hidden=false;$('player').play().catch(()=>{});$('playPause').textContent='Ⅱ'}
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');$('style').value=b.dataset.style+', '+$('style').value.split(',').slice(1).join(',').trim()});
+$('generate').onclick=async()=>{const poetry=$('poetry').value.trim();if(!poetry){$('generationStatus').textContent='Please enter your lyrics first.';return}const btn=$('generate');btn.disabled=true;$('audioBox').hidden=true;$('generationStatus').textContent='Sending your lyrics to the music engine…';try{const payload={poetry,genre:'Jazz',style:$('style').value,voice:$('voice').value,language:$('language').value,mood:$('mood').value,tempo:$('tempo').value,title:$('songTitle').value.trim()};const start=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const data=await start.json();if(!start.ok)throw new Error(data.error||'Could not start generation');let done=false;for(let i=0;i<120;i++){await new Promise(r=>setTimeout(r,3000));const check=await fetch('/api/status?request_id='+encodeURIComponent(data.request_id));const result=await check.json();if(!check.ok)throw new Error(result.error||'Could not check status');if(result.status==='COMPLETED'&&result.audio_url){const title=payload.title||'MuB Song '+new Date().toLocaleString();setAudio(result.audio_url,title,payload.style);songs.unshift({title,style:payload.style,url:result.audio_url});songs=songs.slice(0,30);saveSongs();renderSongs();$('generationStatus').textContent='Song generated. Play it below or from your Songs list.';done=true;break}if(result.status==='FAILED')throw new Error(result.error||'Music generation failed');$('generationStatus').textContent=result.status==='IN_QUEUE'?'Waiting in the music queue…':'Composing your song…'}if(!done)throw new Error('Generation is taking longer than expected. Please try again later.')}catch(e){$('generationStatus').textContent='Generation error: '+e.message}finally{btn.disabled=false}};
+$('playPause').onclick=()=>{if(!$('player').src)return;if($('player').paused){$('player').play();$('playPause').textContent='Ⅱ'}else{$('player').pause();$('playPause').textContent='▶'}};
+$('back').onclick=()=>{$('player').currentTime=0};$('forward').onclick=()=>{$('player').currentTime=Math.min($('player').duration||0,$('player').currentTime+15)};
+$('volume').oninput=e=>$('player').volume=Number(e.target.value);$('seek').oninput=e=>{if($('player').duration)$('player').currentTime=$('player').duration*Number(e.target.value)/100};
+$('player').ontimeupdate=()=>{const p=$('player');$('seek').value=p.duration?p.currentTime/p.duration*100:0;$('currentTime').textContent=fmt(p.currentTime);$('duration').textContent=fmt(p.duration)};
+function fmt(n){if(!Number.isFinite(n))return'0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
+$('clearSongs').onclick=()=>{if(confirm('Clear the song list saved on this device?')){songs=[];saveSongs();renderSongs()}};
+document.querySelectorAll('.mobile-nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.mobile-nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(b.dataset.jump).scrollIntoView({behavior:'smooth',block:'start'})});
+loadSongs();
 </script></body></html>
