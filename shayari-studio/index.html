@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12"><title>MuB Shayari Studio — Words into Music</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#121722;--panel2:#171f2d;--line:#273244;--muted:#9aa7b8;--text:#f5f6fa;--gold:#e7bd70;--mint:#9de2d0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#263149 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:24px 18px 64px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#f2d18c,#9b6b38);display:grid;place-items:center;color:#111;font-size:21px}.tag{font-size:12px;color:var(--mint);border:1px solid #31564f;padding:6px 10px;border-radius:99px}
+.hero{padding:34px 0 26px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(34px,7vw,62px);line-height:1.03;letter-spacing:-2px;margin:10px 0 12px;max-width:720px}.hero p{color:var(--muted);max-width:620px;margin:0}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}.panel{background:linear-gradient(160deg,#151d2a,#10151e);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 55px #0003}.panel h2{font-size:17px;margin:0 0 16px}.label{display:block;font-size:12px;color:#bdc8d6;font-weight:700;margin:16px 0 8px}textarea,select,input{width:100%;background:#0b111a;border:1px solid #303d50;color:var(--text);border-radius:12px;padding:13px 14px;font:inherit;outline:none}textarea{min-height:150px;resize:vertical;line-height:1.7}textarea:focus,select:focus{border-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.choice{border:1px solid #303b4d;background:#101722;border-radius:13px;padding:12px 8px;text-align:center;cursor:pointer;color:#d8dfeb;transition:.15s}.choice:hover{border-color:#8b744f}.choice.active{border-color:var(--gold);background:#2b251c;color:#ffe2a9;box-shadow:inset 0 0 0 1px #9c7744}.choice span{display:block;font-size:20px;margin-bottom:3px}.choice small{font-size:11px;color:var(--muted)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.primary{border:0;border-radius:13px;background:linear-gradient(135deg,#f0d18e,#c58e4d);color:#17130d;font-weight:850;padding:14px 18px;width:100%;font-size:15px;cursor:pointer;margin-top:18px}.secondary{border:1px solid #3a475a;background:#172131;color:#edf2f8;border-radius:11px;padding:10px 13px;font-weight:700;cursor:pointer}.preview{background:#0b111a;border:1px solid #283447;border-radius:15px;padding:16px;white-space:pre-wrap;min-height:210px;color:#d9e2ef;font-size:13px;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.note{color:var(--muted);font-size:12px;margin-top:12px}.status{padding:13px;border-radius:13px;background:#1b241f;border:1px solid #365447;color:#b9e8d8;font-size:13px;margin-top:14px}.footer{color:#778496;font-size:12px;text-align:center;margin-top:28px}.hidden{display:none}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{padding:16px 13px 44px}.panel{padding:17px}.hero{padding-top:20px}.top{margin-bottom:16px}.grid{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">♫</div><div>MuB <span style="color:var(--gold)">Shayari Studio</span></div></div><div class="tag">AI MUSIC WORKSPACE</div></header>
+<section class="hero"><div class="eyebrow">Your words. Your sound.</div><h1>Turn shayari into<br><span style="color:var(--gold)">a song that feels.</span></h1><p>Shape poetry into jazz, classical, hip-hop, Sufi and cinematic song concepts. Build a detailed generation brief and keep every version together.</p></section>
+<section class="layout">
+<div class="panel"><h2>01 — Create your song</h2>
+<label class="label" for="poetry">YOUR SHAYARI</label><textarea id="poetry" placeholder="Paste your Urdu, Hindi, Punjabi or English poetry here...">चाहे तुम मेरी बीनाई खुरच डालो
+मैं फिर भी अपने ख़्वाब नहीं छोड़ूँगा।</textarea>
+<label class="label">CHOOSE A GENRE</label><div class="grid" id="genres">
+<button class="choice active" data-value="Jazz"><span>🎷</span>Jazz<small>Late-night, soulful</small></button>
+<button class="choice" data-value="Classical"><span>🎻</span>Classical<small>Elegant, timeless</small></button>
+<button class="choice" data-value="Hip-hop"><span>🎤</span>Hip-hop<small>Rhythmic, bold</small></button>
+<button class="choice" data-value="Sufi / Qawwali"><span>🪘</span>Sufi / Qawwali<small>Spiritual, intense</small></button>
+<button class="choice" data-value="Acoustic"><span>🎸</span>Acoustic<small>Warm, intimate</small></button>
+<button class="choice" data-value="Cinematic"><span>🎬</span>Cinematic<small>Epic, dramatic</small></button>
+</div>
+<div class="row"><div><label class="label" for="voice">VOCAL</label><select id="voice"><option>Deep male</option><option>Soft male</option><option>Female</option><option>Duet</option><option>Instrumental only</option></select></div><div><label class="label" for="language">LANGUAGE</label><select id="language"><option>Auto-detect</option><option>Urdu</option><option>Hindi</option><option>Punjabi</option><option>English</option><option>Mixed</option></select></div></div>
+<div class="row"><div><label class="label" for="mood">MOOD</label><select id="mood"><option>Melancholic</option><option>Romantic</option><option>Hopeful</option><option>Rebellious</option><option>Spiritual</option><option>Energetic</option></select></div><div><label class="label" for="tempo">TEMPO</label><select id="tempo"><option>Slow</option><option selected>76 BPM — relaxed</option><option>Medium</option><option>Fast</option></select></div></div>
+<button class="primary" id="build">✦ Build my music prompt</button>
+<div class="note">Your original poetry stays unchanged in the prompt. The music provider connection is the next integration step.</div>
+</div>
+<aside class="panel"><h2>02 — Generation brief</h2><div class="preview" id="output">Your song prompt will appear here. Choose your sound and tap “Build my music prompt”.</div><div class="actions"><button class="secondary" id="copy">Copy prompt</button><button class="secondary" id="download">Download .txt</button></div>
+<div class="status"><strong>Studio status</strong><br>Prompt builder ready · Audio generation API not connected yet.</div>
+<label class="label">YOUR WORKFLOW</label><div class="note">1. Paste poetry<br>2. Select genre and voice<br>3. Build your generation brief<br>4. Connect a licensed music API to generate and save audio</div>
+</aside></section><div class="footer">MuB Shayari Studio · Original compositions · Respect the rights of poets and music creators</div></main>
+<script>
+let genre='Jazz',lastPrompt='';
+document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.choice').forEach(x=>x.classList.remove('active'));b.classList.add('active');genre=b.dataset.value}));
+function makePrompt(){const poetry=document.getElementById('poetry').value.trim();if(!poetry){alert('Please paste your shayari first.');return ''}const voice=document.getElementById('voice').value,language=document.getElementById('language').value,mood=document.getElementById('mood').value,tempo=document.getElementById('tempo').value;return `MU B SHAYARI STUDIO — MUSIC GENERATION BRIEF
+
+ORIGINAL POETRY (preserve exactly):
+${poetry}
+
+GENRE: ${genre}
+VOCALS: ${voice}
+LANGUAGE: ${language}
+MOOD: ${mood}
+TEMPO: ${tempo}
+
+COMPOSITION:
+Create an original, professionally arranged song built around the supplied poetry. Preserve every supplied line exactly; do not attribute newly written lyrics to the original poet. Use natural phrasing, expressive dynamics, clear diction and a memorable original melody.
+
+ARRANGEMENT:
+Open with a genre-appropriate instrumental motif, introduce the vocal with space around each line, add an instrumental response between vocal sections, build to an emotional but controlled climax, and finish with a distinctive instrumental outro.
+
+PRODUCTION:
+High-quality studio recording, balanced vocals and instruments, tasteful reverb, clean mix and master. Do not imitate a specific living singer or reproduce an existing recording.
+
+OUTPUT:
+Full song with vocals, plus an instrumental version if supported by the selected provider. Save title, genre, settings and provider job ID with the generation record.`}
+document.getElementById('build').onclick=()=>{lastPrompt=makePrompt();if(lastPrompt)document.getElementById('output').textContent=lastPrompt};
+document.getElementById('copy').onclick=async()=>{if(!lastPrompt)lastPrompt=makePrompt();if(!lastPrompt)return;try{await navigator.clipboard.writeText(lastPrompt);alert('Prompt copied.')}catch(e){alert('Copy is not available in this browser.')}};
+document.getElementById('download').onclick=()=>{if(!lastPrompt)lastPrompt=makePrompt();if(!lastPrompt)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lastPrompt],{type:'text/plain;charset=utf-8'}));a.download='mub-shayari-studio-prompt.txt';a.click();URL.revokeObjectURL(a.href)};
+</script></body></html>
